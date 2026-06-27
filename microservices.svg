@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+<title>Mohamed Sufail - microservices.svg</title>
+  <rect width="800" height="500" fill="#0a0a12" />
+  <!-- Hexagons -->
+  <polygon points="400,100 460,135 460,205 400,240 340,205 340,135" fill="none" stroke="#00ffc8" stroke-width="2" />
+  <polygon points="200,250 260,285 260,355 200,390 140,355 140,285" fill="none" stroke="#ff3d7f" stroke-width="2" />
+  <polygon points="600,250 660,285 660,355 600,390 540,355 540,285" fill="none" stroke="#ff3d7f" stroke-width="2" />
+  <polygon points="400,400 460,435 460,505 400,540 340,505 340,435" fill="none" stroke="#ffce4a" stroke-width="2" />
+  <!-- Connections -->
+  <line x1="340" y1="205" x2="260" y2="285" stroke="#ffffff" stroke-width="1" opacity="0.3" />
+  <line x1="460" y1="205" x2="540" y2="285" stroke="#ffffff" stroke-width="1" opacity="0.3" />
+  <line x1="400" y1="240" x2="400" y2="400" stroke="#ffffff" stroke-width="1" opacity="0.3" />
+  <circle cx="400" cy="170" r="4" fill="#00ffc8" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+<title>Mohamed Sufail - cafe.svg</title>
+  <rect width="800" height="500" fill="#0a0a12" />
+  <!-- Cup -->
+  <path d="M250 200 L550 200 L520 380 L280 380 Z" fill="none" stroke="#00ffc8" stroke-width="3" />
+  <!-- Handle -->
+  <path d="M550 230 Q620 230 620 290 Q620 350 550 350" fill="none" stroke="#00ffc8" stroke-width="3" />
+  <!-- Coffee -->
+  <path d="M270 220 L530 220 L505 360 L295 360 Z" fill="#00ffc8" opacity="0.1" />
+  <!-- Steam -->
+  <path d="M350 180 Q340 150 360 130 Q380 110 370 80" fill="none" stroke="#ff3d7f" stroke-width="2" opacity="0.6" />
+  <path d="M400 180 Q390 150 410 130 Q430 110 420 80" fill="none" stroke="#ff3d7f" stroke-width="2" opacity="0.6" />
+  <path d="M450 180 Q440 150 460 130 Q480 110 470 80" fill="none" stroke="#ff3d7f" stroke-width="2" opacity="0.6" />
+  <!-- Receipt -->
+  <rect x="630" y="250" width="100" height="140" fill="none" stroke="#ffce4a" stroke-width="2" />
+  <line x1="650" y1="280" x2="710" y2="280" stroke="#ffce4a" stroke-width="1" />
+  <line x1="650" y1="300" x2="710" y2="300" stroke="#ffce4a" stroke-width="1" />
+  <line x1="650" y1="320" x2="680" y2="320" stroke="#ffce4a" stroke-width="1" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+<title>Mohamed Sufail - car-service.svg</title>
+  <rect width="800" height="500" fill="#0a0a12" />
+  <!-- Car Body -->
+  <path d="M150 300 L200 200 L500 200 L600 280 L650 300 L650 350 L150 350 Z" fill="none" stroke="#00ffc8" stroke-width="3" />
+  <!-- Windows -->
+  <path d="M230 210 L350 210 L350 270 L200 270 Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3" />
+  <path d="M370 210 L480 210 L560 270 L370 270 Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.3" />
+  <!-- Wheels -->
+  <circle cx="250" cy="350" r="40" fill="none" stroke="#ff3d7f" stroke-width="3" />
+  <circle cx="250" cy="350" r="15" fill="none" stroke="#ff3d7f" stroke-width="2" />
+  <circle cx="550" cy="350" r="40" fill="none" stroke="#ff3d7f" stroke-width="3" />
+  <circle cx="550" cy="350" r="15" fill="none" stroke="#ff3d7f" stroke-width="2" />
+  <!-- Gear Icon -->
+  <path d="M620,120 L640,120 L645,140 L660,145 L675,135 L690,150 L680,165 L685,180 L700,185 L700,205 L685,210 L680,225 L690,240 L675,255 L660,245 L645,250 L640,270 L620,270 L615,250 L600,245 L585,255 L570,240 L580,225 L575,210 L560,205 L560,185 L575,180 L580,165 L570,150 L585,135 L600,145 L615,140 Z" fill="none" stroke="#ffce4a" stroke-width="2" />
+  <circle cx="630" cy="195" r="20" fill="none" stroke="#ffce4a" stroke-width="2" />
+</svg>
